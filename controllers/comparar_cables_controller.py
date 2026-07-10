@@ -32,8 +32,9 @@ def registrar_callbacks_comparar_cables(app):
                 cables = list(cables_data.keys())
             else:
                 # Fallback a cable manager
-                cable_manager = CableManager()
-                cables = cable_manager.obtener_lista_cables()
+                from config.app_config import DATA_DIR
+                cable_manager = CableManager(DATA_DIR / "cables.json")
+                cables = cable_manager.obtener_cables()
             
             return [{"label": cable, "value": cable} for cable in sorted(cables)]
         except Exception as e:

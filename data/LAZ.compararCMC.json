@@ -1,0 +1,77 @@
+{
+  "titulo": "LAZ",
+  "fecha_creacion": "2026-06-29T09:55:48.955718",
+  "fecha_modificacion": "2026-06-29T09:58:02.261434",
+  "version": "1.0",
+  "parametros_linea": {
+    "L_vano": 400,
+    "theta": 0,
+    "Vmax": 38.9,
+    "Vmed": 15.56,
+    "t_hielo": 0,
+    "exposicion": "C",
+    "clase": "C",
+    "Zco": 2,
+    "Cf_cable": 1
+  },
+  "configuracion_calculo": {
+    "VANO_DESNIVELADO": false,
+    "H_PIQANTERIOR": 0,
+    "H_PIQPOSTERIOR": 0,
+    "SALTO_PORCENTUAL": 0.05,
+    "PASO_AFINADO": 0.01,
+    "OBJ_CONDUCTOR": "FlechaMin",
+    "RELFLECHA_SIN_VIENTO": true
+  },
+  "estados_climaticos": {
+    "I": {
+      "temperatura": 35,
+      "descripcion": "Tmáx",
+      "viento_velocidad": 0,
+      "hielo_espesor": 0,
+      "restriccion_conductor": 0.25,
+      "restriccion_guardia": 0.7,
+      "espesor_hielo": 0
+    },
+    "II": {
+      "temperatura": -20,
+      "descripcion": "Tmín",
+      "viento_velocidad": 0,
+      "hielo_espesor": 0,
+      "restriccion_conductor": 0.4,
+      "restriccion_guardia": 0.7,
+      "espesor_hielo": 0
+    },
+    "III": {
+      "temperatura": 10,
+      "descripcion": "Vmáx",
+      "viento_velocidad": 38.9,
+      "hielo_espesor": 0,
+      "restriccion_conductor": 0.4,
+      "restriccion_guardia": 0.7,
+      "espesor_hielo": 0
+    },
+    "IV": {
+      "temperatura": -5,
+      "descripcion": "Vmed",
+      "viento_velocidad": 15.56,
+      "hielo_espesor": 0.01,
+      "restriccion_conductor": 0.4,
+      "restriccion_guardia": 0.7,
+      "espesor_hielo": 0.035
+    },
+    "V": {
+      "temperatura": 8,
+      "descripcion": "TMA",
+      "viento_velocidad": 0,
+      "hielo_espesor": 0,
+      "restriccion_conductor": 0.25,
+      "restriccion_guardia": 0.7,
+      "espesor_hielo": 0
+    }
+  },
+  "cables_seleccionados": [
+    "AlAc 300/50",
+    "AlAc 435/55"
+  ]
+}

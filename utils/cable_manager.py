@@ -6,8 +6,12 @@ import json
 from pathlib import Path
 from typing import Dict, Any, List
 
+from config.app_config import DATA_DIR
+
 class CableManager:
-    def __init__(self, cables_path: Path):
+    def __init__(self, cables_path: Path = None):
+        if cables_path is None:
+            cables_path = DATA_DIR / "cables.json"
         self.cables_path = cables_path
         self.cables_data = self.cargar_cables()
     
